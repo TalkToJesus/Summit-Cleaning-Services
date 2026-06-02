@@ -1,0 +1,6 @@
+{
+  "name": "Summit Cleaning Services",
+  "description": "Premium professional cleaning website for Summit Cleaning Services in Jackson, Michigan and surrounding areas. Featuring service configurations, customer reviews, dynamic booking estimations, and client portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
