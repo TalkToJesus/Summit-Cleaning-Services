@@ -116,7 +116,7 @@ export default function ContactInquiry() {
                   <div>
                     <span className="block text-[10px] font-mono tracking-wider font-bold text-slate-400 uppercase">Hours of Operation</span>
                     <span className="block text-sm font-bold text-slate-900 mt-0.5">
-                      Monday - Saturday: 8am - 7pm
+                      Monday - Saturday: 8am - 5pm
                     </span>
                     <span className="text-[10px] text-red-500 font-bold block mt-0.5 leading-none">Sunday: Closed</span>
                   </div>

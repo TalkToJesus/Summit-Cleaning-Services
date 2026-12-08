@@ -338,7 +338,7 @@ export const FAQS: FAQItem[] = [
     id: 'faq7',
     category: 'booking',
     question: 'WHEN WILL I GET CHARGED?',
-    answer: 'You will be charged upon the completion of your clean. We do guarantee our services. All feedback is appreciated!'
+    answer: 'You will be charged on the same day after the completion of your clean. We do guarantee our services. All feedback is appreciated!'
   }
 ];
 
