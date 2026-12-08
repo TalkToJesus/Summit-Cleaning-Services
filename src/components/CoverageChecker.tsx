@@ -47,6 +47,10 @@ export default function CoverageChecker() {
             <p className="text-sm sm:text-base text-slate-350 leading-relaxed font-light">
               We started here in mid-Michigan, bringing consistent, sparkling standards to local households, vacation rental investors, and small business owners. Our professionals are active across the region daily.
             </p>
+            <div className="bg-blue-500/10 border border-blue-500/20 rounded-xl p-3 text-xs text-slate-300 leading-normal flex items-start gap-2 max-w-xl">
+              <span className="text-blue-400 font-bold shrink-0 mt-0.5">ℹ️</span>
+              <span>Please note: For jobs located over 30 miles from Jackson, a dynamic fuel mileage/travel fee may be assessed for our cleaners to cover transport.</span>
+            </div>
 
             {/* List of cities */}
             <div className="space-y-3 pt-2">
@@ -169,7 +173,7 @@ export default function CoverageChecker() {
 
               {/* Service Areas details */}
               <div className="flex items-center justify-between text-[11px] text-slate-450 border-t border-slate-800 pt-4">
-                <span>Vetted Crews • Bonded & Fully Insured</span>
+                <span>Vetted Crews • Fully Insured</span>
                 <span className="text-blue-400 font-medium">Licensed in Michigan</span>
               </div>
 

@@ -135,7 +135,7 @@ export default function Footer() {
               <ShieldCheck className="w-5 h-5 text-blue-400 shrink-0 mt-0.5" />
               <div className="text-[11px] leading-tight text-slate-400">
                 <span className="block font-semibold text-slate-200">Official Local Business</span>
-                <span className="block mt-0.5">Licensed, Bonded, Background Cleared & Multi-Million Liability Insured.</span>
+                <span className="block mt-0.5">Licensed, Background Cleared & Multi-Million Liability Insured.</span>
               </div>
             </div>
           </div>
